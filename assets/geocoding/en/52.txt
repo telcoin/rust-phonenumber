@@ -143,6 +143,7 @@
 52447|Contepec/Maravatio, MICH
 52448|Queretaro
 52449|Aguascalientes/Jesus Maria, AGS
+52450|Morelia
 52451|Michoacan
 52452|Nuevo San Juan Parangaricutiro/Uruapan, MICH
 52453|Apatzingan, MICH
@@ -224,10 +225,10 @@
 52652|Chihuahua
 52653|Luis B. Sanchez/San Luis Rio Colorado, SON
 52656|Chihuahua
-526571|Chihuahua
-526572|Juarez/Chihuahua
+52657|Chihuahua
 52658|Baja California
 52659|Chihuahua
+52660|Culiacan
 52661|Primo Tapia/Rosarito, BCN
 52662|Sonora
 52665|Tecate, BCN
